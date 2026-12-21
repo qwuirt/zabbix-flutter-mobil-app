@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Ihor Hrymut 👋</h1>
-<h3 align="center">Server Engineer & Mobile App Developer · Uzhhorod, Ukraine 🇺🇦</h3>
+<h3 align="center">Server Engineer & Mobile App Developer </h3>
 
 <p align="center">
   <a href="mailto:Ihor.hrymut@gmail.com"><img src="https://img.shields.io/badge/Email-Ihor.hrymut%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
